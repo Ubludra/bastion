@@ -1,0 +1,2 @@
+# Install only on the Windows endpoint that will host the BASTION service.
+pywin32>=306; platform_system == 'Windows'
